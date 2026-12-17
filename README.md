@@ -8,4 +8,5 @@ This repository contains my learning exercises.
 - Become proficient in SQL.
 - Learn Python for data analysis.
 - Build a data science portfolio.
-
+## My Current Progress
+I am practising Git commands.

@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # My Learning Journey
 This repository contains my learning exercises.
 ## Skills I'm learning
@@ -10,3 +11,6 @@ This repository contains my learning exercises.
 - Build a data science portfolio.
 ## My Current Progress
 I am practising Git commands.
+=======
+
+>>>>>>> origin/main
